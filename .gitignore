@@ -1,0 +1,8 @@
+Debug/
+Release/
+.settings/
+.metadata/
+.vscode/
+*.launch
+*.cfg
+.DS_Store

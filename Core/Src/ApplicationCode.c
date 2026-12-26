@@ -16,8 +16,6 @@
 #include "LEDControl.h"
 
 
-extern void initialise_monitor_handles(void); 
-
 #if COMPILE_TOUCH_FUNCTIONS == 1
 static STMPE811_TouchData StaticTouchData;
 #if TOUCH_INTERRUPT_ENABLED == 1
@@ -28,7 +26,6 @@ void LCDTouchScreenInterruptGPIOInit(void);
 
 void ApplicationInit(void)
 {
-	initialise_monitor_handles(); // Allows printf functionality
     LTCD__Init();
     LTCD_Layer_Init(0);
     LCD_Clear(LCD_COLOR_WHITE);

@@ -27,7 +27,7 @@ Aces always count as 11, the dealer doesn't draw extra cards, and every bet is $
 
 ## Building
 
-Import the folder into STM32CubeIDE as an existing project. The program enables semihosting at startup, so run it with a debugger attached.
+Import the folder into STM32CubeIDE as an existing project.
 
 ## Credits
 

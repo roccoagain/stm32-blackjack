@@ -2,6 +2,8 @@
 
 #include <stdint.h>
 
+#include "main.h"
+
 // note: probably important settings of note from .ioc file:
 // 16 bit prescaler (PSC 16 bit value) : 0
 // Counter mode                        : up
